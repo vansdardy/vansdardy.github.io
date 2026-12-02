@@ -8,7 +8,7 @@ tags-zh: ["金融", "投资"]
 
 Warren Buffett, on December 1st, 2026, dies at 96.
 
-I will keep my message short, just like his [last message](https://www.berkshirehathaway.com/message.html) (which I find to be rather *him*). I don't like to idolize people, but Warren Buffett is definitely someone worth paying more attention to. I am also not necessarily writing this because he is rich (but he ***really*** is very rich), but more because I learned some valuable life lessons from him.
+I will keep my message short. I don't like to idolize people, but Warren Buffett is definitely someone worth paying more attention to. I am also not necessarily writing this because he is rich (but he ***really*** is very rich), but more because I learned some valuable life lessons from him.
 
 Say what you want about his lifestyle, whether he is faking being simple in life or not, that's up to you.
 
