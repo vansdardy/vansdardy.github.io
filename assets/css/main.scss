@@ -262,6 +262,10 @@ main { flex: 1 0 auto; }
 /* Blog post header: date, English tags, Chinese tags on separate rows. */
 .post-meta { display: grid; gap: .55rem; margin-top: 1rem; }
 .post-meta__row { display: flex; flex-wrap: wrap; gap: .4rem; }
+
+/* LaTeX (KaTeX): long display formulas scroll sideways instead of overflowing on phones. */
+.katex { font-size: 1.08em; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
 .project-page__links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
 
 /* ============================================================================
